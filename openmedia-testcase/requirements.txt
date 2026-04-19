@@ -1,0 +1,8 @@
+Django==4.0.2
+requests
+bs4
+django-environ
+dj-database-url
+psycopg2-binary
+flake8
+gunicorn
